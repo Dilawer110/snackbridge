@@ -1,0 +1,7 @@
+cd snackbridge
+git init
+git add .
+git commit -m "SnackBridge with GitHub Pages demo mode"
+git branch -M main
+git remote add origin https://github.com/<your-username>/snackbridge.git
+git push -u origin main
